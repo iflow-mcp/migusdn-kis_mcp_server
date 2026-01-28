@@ -1,5 +1,5 @@
 [project]
-name = "kis-mcp-server"
+name = "iflow-mcp_migusdn_kis-mcp-server"
 version = "0.1.0"
 description = "한국투자증권 REST API를 사용한 MCP(Model Context Protocol) 서버"
 readme = "README.md"
@@ -15,3 +15,6 @@ dependencies = [
     "pathlib>=1.0.1",
     "python-dotenv>=1.1.0",
 ]
+
+[project.scripts]
+kis-mcp-server = "server:main"

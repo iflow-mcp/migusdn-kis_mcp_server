@@ -1,0 +1,2 @@
+[console_scripts]
+kis-mcp-server = server:main

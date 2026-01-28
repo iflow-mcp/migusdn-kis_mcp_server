@@ -766,3 +766,7 @@ async def inquery_overseas_stock_price(symbol: str, market: str):
 if __name__ == "__main__":
     logger.info("Starting MCP server...")
     mcp.run()
+def main():
+    """Main entry point for the MCP server"""
+    logger.info("Starting MCP server...")
+    mcp.run()
